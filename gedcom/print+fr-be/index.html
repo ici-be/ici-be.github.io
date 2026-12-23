@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lignées a déménagé</title>
+    <link rel="canonical" href="https://gen.ici.be/print/" />
+    <script>
+      // l'ancienne version gardée hors ligne ne doit plus répondre à la place de cette page
+      if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(function (l) {
+        l.forEach(function (r) { if (new URL(r.scope).pathname.indexOf('/gedcom') === 0) r.unregister() })
+      }).catch(function () {})
+      location.replace('https://gen.ici.be/print/' + location.search + location.hash)
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=https://gen.ici.be/print/" /></noscript>
+  </head>
+  <body>
+    <p>Le site a déménagé : <a href="https://gen.ici.be/print/">gen.ici.be/print</a></p>
+  </body>
+</html>
